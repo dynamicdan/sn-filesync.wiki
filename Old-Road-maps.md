@@ -1,5 +1,3 @@
-## Old Road Maps
-
 Below are the things already achieved in this project. Many thanks to feedback and contributors!
 
 ### Pre 4.1.2
